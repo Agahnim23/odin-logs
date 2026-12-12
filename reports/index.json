@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.9"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261212-100322-u6vn",
+      "title": "J A Z Z Z Z Z",
+      "commanders": [
+        "J A Z Z Z Z Z"
+      ],
+      "guild": {
+        "id": "C71A0BF8-083C-4205-BD13-E30D0C343335",
+        "name": "NA Wolves Of",
+        "tag": "ODIN"
+      },
+      "dateStart": "2026-12-12T09:03:22.000Z",
+      "dateEnd": "2026-12-12T10:02:41.943Z",
+      "dateLabel": "12.12.2026, 10:03:22 - 12.12.2026, 11:02:41",
+      "url": "https://Agahnim23.github.io/odin-logs/?report=20261212-100322-u6vn",
+      "publishedBy": "Agahnim23",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 18,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 28
+      }
+    },
     {
       "id": "20261026-195936-t3h1",
       "title": "J A Z Z Z Z Z",
